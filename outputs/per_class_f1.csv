@@ -1,0 +1,4 @@
+Class,VADER F1,TextBlob F1
+negative,0.4331,0.3043
+neutral,0.0444,0.0772
+positive,0.8864,0.8408
